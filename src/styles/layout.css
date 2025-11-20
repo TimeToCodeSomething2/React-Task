@@ -1,0 +1,124 @@
+.header {
+    background: #2c2521;     /* тёмная полоса как в макете */
+    color: #fff;
+    padding: 18px 0;
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.logo__title {
+    font-weight: 600;
+    letter-spacing: .25em;
+}
+
+.logo__subtitle {
+    font-size: 10px;
+    opacity: .7;
+}
+
+.nav {
+    display: flex;
+    gap: 24px;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: .08em;
+}
+
+.nav__link {
+    position: relative;
+}
+
+.nav__link.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 1px;
+    background: #fff;
+}
+
+.header__contacts {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 13px;
+}
+
+.header__phone {
+    font-weight: 500;
+}
+
+.footer {
+    background: #26201d;
+    color: #fff;
+    padding: 32px 0;
+    margin-top: 64px;
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.footer__cols {
+    display: flex;
+    gap: 48px;
+}
+
+.footer__title {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    margin-bottom: 12px;
+}
+
+.footer__link {
+    display: block;
+    font-size: 13px;
+    opacity: .8;
+    margin-bottom: 4px;
+}
+
+.footer__btn {
+    margin-top: 12px;
+    border-color: #c38a5b;
+}
+
+.footer__socials {
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.footer__social {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #3b322d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s ease;
+}
+
+.footer__social img {
+    width: 26px;
+    height: 26px;
+}
+
+.footer__social:hover {
+    opacity: 0.7;
+}

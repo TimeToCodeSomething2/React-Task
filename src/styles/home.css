@@ -1,0 +1,55 @@
+.hero {
+    position: relative;
+    height: 420px;
+    background: url('/hero-bg.jpg') center/cover no-repeat;
+    color: #fff;
+}
+
+.hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,.6), rgba(0,0,0,.3));
+}
+
+.hero__content {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.hero__caption {
+    font-size: 12px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.hero__title {
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: .16em;
+    margin: 0 0 16px;
+}
+
+.hero__text {
+    max-width: 420px;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.objects-map {
+    background: #3b322d;
+    border-radius: 4px;
+    padding: 24px;
+    color: #fff;
+}
+
+.objects-map__placeholder {
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+
